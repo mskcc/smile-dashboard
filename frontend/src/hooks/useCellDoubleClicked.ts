@@ -1,4 +1,4 @@
-import { CellDoubleClickedEvent } from "ag-grid-community";
+import { CellDoubleClickedEvent } from "@ag-grid-community/core";
 import { useUserEmail } from "../contexts/UserEmailContext";
 import { allEditableSampleFields } from "../pages/samples/config";
 import { editableRequestFields } from "../pages/requests/config";

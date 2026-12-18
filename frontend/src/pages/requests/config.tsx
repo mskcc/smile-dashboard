@@ -1,5 +1,5 @@
 import { DashboardRequest } from "../../generated/graphql";
-import { ColDef, ICellRendererParams } from "ag-grid-community";
+import { ColDef, ICellRendererParams } from "@ag-grid-community/core";
 import { Button } from "react-bootstrap";
 import { RecordValidation } from "../../components/RecordValidation";
 import { REQUEST_STATUS_MAP } from "../../configs/recordValidationMaps";

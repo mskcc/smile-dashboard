@@ -1,5 +1,5 @@
-import { AgGridReact } from "ag-grid-react";
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+import { AgGridReact } from "@ag-grid-community/react";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import { RefObject, ClipboardEvent, useEffect } from "react";
 import {
   CellDoubleClickedEvent,
@@ -7,7 +7,7 @@ import {
   ColDef,
   ITooltipParams,
   RowClassRules,
-} from "ag-grid-community";
+} from "@ag-grid-community/core";
 import { useNavigate } from "react-router-dom";
 import { createCustomHeader, lockIcon } from "../configs/gridIcons";
 import { RecordChange } from "../types/shared";

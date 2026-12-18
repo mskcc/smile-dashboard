@@ -10,8 +10,8 @@ import { parseUserSearchVal } from "../utils/parseSearchQueries";
 import {
   IServerSideDatasource,
   IServerSideGetRowsParams,
-} from "ag-grid-community";
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+} from "@ag-grid-community/core";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import { usePhiEnabled } from "../contexts/PhiEnabledContext";
 import { LazyQueryHookOptions, useLazyQuery } from "@apollo/client";
 import { CACHE_BLOCK_SIZE } from "../configs/shared";
