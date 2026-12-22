@@ -1,7 +1,9 @@
 import { CohortBuilderSample } from "../components/CohortBuilderContainer";
 import { TempoCohortRequest } from "../generated/graphql";
 
-const VALID_COHORT_TYPES = new Set(["investigator", "operational"]);
+const SELECTABLE_COHORT_TYPES = ["investigator", "operational"];
+// MSKWESRP is not selectable in the dropdown but is valid when passed through
+const VALID_COHORT_TYPES = new Set([...SELECTABLE_COHORT_TYPES, "MSKWESRP"]);
 
 export function validateCohortBuilderInput(
   tempoCohortRequest: TempoCohortRequest,
@@ -22,9 +24,9 @@ export function validateCohortBuilderInput(
   if (!VALID_COHORT_TYPES.has(tempoCohortRequest.type)) {
     // these are fixed options so if this check fails then something is seriously wrong
     alert(
-      `Invalid cohort type: ${
+      `Invalid project type: ${
         tempoCohortRequest.type
-      }\nMust be one of: ${Array.from(VALID_COHORT_TYPES).join(", ")}`
+      }\nMust be one of: ${SELECTABLE_COHORT_TYPES.join(", ")}`
     );
     return false;
   }

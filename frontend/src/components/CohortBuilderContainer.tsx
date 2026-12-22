@@ -270,6 +270,11 @@ export function CohortBuilderContainer({
               >
                 <option value="investigator">investigator</option>
                 <option value="operational">operational</option>
+                {tempoCohortRequest.type === "MSKWESRP" && (
+                  <option value="MSKWESRP" disabled hidden>
+                    MSKWESRP
+                  </option>
+                )}
               </Form.Select>
             </label>
           </Col>
