@@ -6,7 +6,7 @@ import {
   useRef,
   useState,
 } from "react";
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
 import {
   DashboardCohortValidationStatus,
@@ -35,7 +35,7 @@ import { CellChangesContainer } from "./CellChangesContainer";
 import { DownloadButton } from "../components/DownloadButton";
 import { DataGrid } from "./DataGrid";
 import { DownloadModal } from "./DownloadModal";
-import { ColDef } from "ag-grid-community";
+import { ColDef } from "@ag-grid-community/core";
 import {
   POLL_INTERVAL,
   ROUTE_PARAMS,

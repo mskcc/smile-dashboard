@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { ColDef } from "ag-grid-community";
+import { ColDef } from "@ag-grid-community/core";
 import {
   AgGridSortDirection,
   DashboardSample,

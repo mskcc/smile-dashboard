@@ -12,9 +12,8 @@ import { ProtectedRoute } from "./components/ProtectedRoute";
 import { ROUTE_PARAMS } from "./configs/shared";
 
 // Required imports for AG Grid tables to render correctly
-import "ag-grid-community/styles/ag-grid.css";
-import "ag-grid-community/styles/ag-theme-alpine.css";
-import "ag-grid-enterprise";
+import "@ag-grid-community/styles/ag-grid.css";
+import "@ag-grid-community/styles/ag-theme-alpine.css";
 
 export default function App() {
   return (

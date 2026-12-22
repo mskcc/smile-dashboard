@@ -1,6 +1,6 @@
 import { Button, Col, Container, Form, Row } from "react-bootstrap";
-import { AgGridReact } from "ag-grid-react";
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+import { AgGridReact } from "@ag-grid-community/react";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import React, { RefObject, useEffect } from "react";
 import { CohortBuilderDownloadButton } from "./CohortBuilderDownloadButton";
 import {

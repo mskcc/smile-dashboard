@@ -1,4 +1,4 @@
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import React, { RefObject } from "react";
 import { CohortBuilderSample } from "./CohortBuilderContainer";
 import { Button } from "react-bootstrap";

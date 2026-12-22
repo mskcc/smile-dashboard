@@ -1,4 +1,4 @@
-import { ColDef, IFilterDef } from "ag-grid-community";
+import { ColDef, IFilterDef } from "@ag-grid-community/core";
 import moment from "moment";
 
 export function formatCellDate(date: moment.MomentInput) {
