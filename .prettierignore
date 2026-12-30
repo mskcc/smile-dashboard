@@ -25,6 +25,7 @@
 *txt
 *yml
 .DS_Store
+.dockerignore
 .gitignore
 .prettierignore
 LICENSE

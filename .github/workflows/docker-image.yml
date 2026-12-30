@@ -5,21 +5,31 @@ on:
     tags:
       - "*.RELEASE"
 
+permissions:
+  contents: read
+
 jobs:
   publish_images:
     runs-on: ubuntu-latest
+    # holds the Docker Hub secrets; its reviewers and allowed branches/tags are set in the repository settings
+    environment: dockerhub
+    env:
+      DASHBOARD_IMAGE: cmometadb/smile-dashboard:${{ github.ref_name }}
+      GRAPHQL_IMAGE: cmometadb/graphql-client:${{ github.ref_name }}
     steps:
-    - name: checkout
-      uses: actions/checkout@v4
-    - name: build smile-dashboard image
-      run: docker build -f Dockerfile . -t cmometadb/smile-dashboard:${{ github.ref_name }}
-    - name: push smile-dashboard image
-      run: |
-        docker login -u ${{ secrets.DOCKERHUB_USERNAME }} -p ${{ secrets.DOCKERHUB_TOKEN }}
-        docker push cmometadb/smile-dashboard:${{ github.ref_name }}
-    - name: build graphql-client image
-      run: docker build -f graphql-server/Dockerfile . -t cmometadb/graphql-client:${{ github.ref_name }}
-    - name: push graphql-client image
-      run: |
-        docker login -u ${{ secrets.DOCKERHUB_USERNAME }} -p ${{ secrets.DOCKERHUB_TOKEN }}
-        docker push cmometadb/graphql-client:${{ github.ref_name }}
+      - name: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: build smile-dashboard image
+        run: docker build -f Dockerfile . -t "$DASHBOARD_IMAGE"
+      - name: build graphql-client image
+        run: docker build -f graphql-server/Dockerfile . -t "$GRAPHQL_IMAGE"
+      - name: push images
+        env:
+          DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          printf '%s' "$DOCKERHUB_TOKEN" | docker login --username "$DOCKERHUB_USERNAME" --password-stdin
+          docker push "$DASHBOARD_IMAGE"
+          docker push "$GRAPHQL_IMAGE"
