@@ -1,6 +1,6 @@
 import { Dispatch, SetStateAction, useEffect, useState } from "react";
 import { usePhiEnabled } from "../contexts/PhiEnabledContext";
-import { ColDef } from "ag-grid-community";
+import { ColDef } from "@ag-grid-community/core";
 
 interface UseTogglePhiColumnsParams {
   setColDefs: Dispatch<SetStateAction<Array<ColDef>>>;

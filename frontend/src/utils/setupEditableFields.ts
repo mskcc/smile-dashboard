@@ -2,7 +2,7 @@ import {
   CellClassParams,
   ColDef,
   EditableCallbackParams,
-} from "ag-grid-community";
+} from "@ag-grid-community/core";
 import { RecordChange } from "../types/shared";
 import { createCustomHeader } from "../configs/gridIcons";
 

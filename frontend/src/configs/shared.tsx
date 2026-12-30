@@ -1,4 +1,4 @@
-import { ColDef } from "ag-grid-community";
+import { ColDef } from "@ag-grid-community/core";
 
 export const POLL_INTERVAL = 5000; // 5s
 

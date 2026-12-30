@@ -1,5 +1,5 @@
 import { Button, ButtonGroup } from "react-bootstrap";
-import { ColDef } from "ag-grid-community";
+import { ColDef } from "@ag-grid-community/core";
 import InfoIcon from "@material-ui/icons/InfoOutlined";
 import { CustomTooltip } from "../components/CustomToolTip";
 import { useState } from "react";

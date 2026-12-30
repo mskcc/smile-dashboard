@@ -1,4 +1,4 @@
-import { ColDef, RowNode } from "ag-grid-community";
+import { ColDef, RowNode } from "@ag-grid-community/core";
 
 export interface RecordChange {
   recordId: string;

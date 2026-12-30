@@ -1,5 +1,5 @@
 import { RefObject, useCallback, useMemo, useState } from "react";
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import {
   DashboardCohortValidationStatus,
   DashboardSample,

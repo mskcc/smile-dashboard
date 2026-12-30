@@ -6,7 +6,7 @@ import {
   InputMaybe,
   Scalars,
 } from "../../generated/graphql";
-import { ColDef, ICellRendererParams } from "ag-grid-community";
+import { ColDef, ICellRendererParams } from "@ag-grid-community/core";
 import { Button } from "react-bootstrap";
 import { getPhiColDefProps } from "../../configs/shared";
 import {

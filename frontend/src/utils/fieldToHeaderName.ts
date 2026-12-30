@@ -1,4 +1,4 @@
-import { ColDef } from "ag-grid-community";
+import { ColDef } from "@ag-grid-community/core";
 
 export function buildFieldToHeaderName(
   colDefs: ColDef[]

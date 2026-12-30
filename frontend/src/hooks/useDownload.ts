@@ -1,10 +1,10 @@
 import { RefObject, useState } from "react";
 import jsdownload from "js-file-download";
 import JSZip from "jszip";
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import { QueryResult } from "@apollo/client";
 import { parseUserSearchVal } from "../utils/parseSearchQueries";
-import { ColDef, Column } from "ag-grid-community";
+import { ColDef, Column } from "@ag-grid-community/core";
 
 /**
  * Describes a single file produced by a `DownloadOption`.

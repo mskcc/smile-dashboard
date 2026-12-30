@@ -1,9 +1,9 @@
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import {
   CellEditRequestEvent,
   EditableCallbackParams,
   GridApi,
-} from "ag-grid-community";
+} from "@ag-grid-community/core";
 
 /**
  * Custom handler for paste events in AG Grid.

@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { DataGrid } from "../../components/DataGrid";
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import { useFetchData } from "../../hooks/useFetchData";
 import {
   DashboardPatient,

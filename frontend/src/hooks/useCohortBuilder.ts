@@ -1,5 +1,5 @@
 import { RefObject, useState } from "react";
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import { TempoCohortRequest } from "../generated/graphql";
 import {
   CohortBuilderSample,

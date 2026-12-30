@@ -4,8 +4,8 @@ import { useWarningModal } from "../contexts/WarningContext";
 import {
   CellEditRequestEvent,
   IServerSideGetRowsParams,
-} from "ag-grid-community";
-import { AgGridReact as AgGridReactType } from "ag-grid-react/lib/agGridReact";
+} from "@ag-grid-community/core";
+import { AgGridReact as AgGridReactType } from "@ag-grid-community/react";
 import {
   DashboardCohort,
   DashboardCohortInput,

@@ -2,8 +2,8 @@ import { useState } from "react";
 import { DashboardRequest } from "../generated/graphql";
 import { WarningIconButton } from "./WarningIconButton";
 import { Button, Modal } from "react-bootstrap";
-import { ColDef } from "ag-grid-community";
-import { AgGridReact } from "ag-grid-react";
+import { ColDef } from "@ag-grid-community/core";
+import { AgGridReact } from "@ag-grid-community/react";
 import {
   MISSING_STATUS,
   REQUEST_STATUS_MAP,

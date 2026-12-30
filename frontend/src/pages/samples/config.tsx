@@ -7,7 +7,7 @@ import {
   CellClassParams,
   ColDef,
   ICellRendererParams,
-} from "ag-grid-community";
+} from "@ag-grid-community/core";
 import { RecordValidation } from "../../components/RecordValidation";
 import { SAMPLE_STATUS_MAP } from "../../configs/recordValidationMaps";
 import { Check, Launch } from "@material-ui/icons";
