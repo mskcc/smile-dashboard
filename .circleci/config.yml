@@ -9,7 +9,7 @@ defaults: &defaults
     - image: cimg/node:16.20.2-browsers
   resource_class: large
 
-version: 2
+version: 2.1
 jobs:
   install:
     <<: *defaults
@@ -45,7 +45,6 @@ jobs:
           command: cd /tmp/repo/ && yarn run prettierCheckCircleCI
 
 workflows:
-  version: 2
   install_and_prettify:
     jobs:
       - install:
